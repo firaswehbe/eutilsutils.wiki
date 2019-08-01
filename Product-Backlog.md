@@ -1,5 +1,5 @@
 _Updated at: 2019-08-01_  
 _Updated by: @firaswehbe_
 
-1. ~[001](https://github.com/firaswehbe/eutilutils#11) Hello~
+1. [001](https://github.com/firaswehbe/eutilutils/issues/11) Hello
 2. [003](study_003) World
